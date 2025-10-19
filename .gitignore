@@ -1,0 +1,13 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+*.log
+*.DS_Store
+*.swp
+*.sln.docstates
+**/appsettings.*.local.json
+**/secrets.json
